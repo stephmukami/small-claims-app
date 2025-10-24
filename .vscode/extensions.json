@@ -1,0 +1,10 @@
+{
+  "recommendations": [
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "naumovs.color-highlight",
+    "ritwickdey.LiveServer",
+    "vue.volar",
+    "antfu.unocss"
+  ]
+}
